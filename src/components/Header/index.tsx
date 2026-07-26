@@ -1,19 +1,18 @@
+import { Produto } from '../../App'
 import * as S from './styles'
 
-import { Produto } from '../../App'
-
-import cesta from '../../assets/cesta.png'
+// Importamos a função para formatar o preço, que geralmente está no componente de Produto
 import { paraReal } from '../Produto'
 
 type Props = {
-  itensNoCarrinho: Produto[]
   favoritos: Produto[]
+  itensNoCarrinho: Produto[]
 }
 
-const Header = ({ itensNoCarrinho, favoritos }: Props) => {
+const Header = ({ favoritos, itensNoCarrinho }: Props) => {
+  // Calculamos o valor total somando o preço de cada item no carrinho
   const valorTotal = itensNoCarrinho.reduce((acc, item) => {
-    acc += item.preco
-    return acc
+    return acc + item.preco
   }, 0)
 
   return (
@@ -21,7 +20,8 @@ const Header = ({ itensNoCarrinho, favoritos }: Props) => {
       <h1>EBAC Sports</h1>
       <div>
         <span>{favoritos.length} favoritos</span>
-        <img src={cesta} />
+        <img src="https://path-to-icon.png" />
+        {/* Aqui exibimos a quantidade de itens e o valor total vindos do Redux */}
         <span>
           {itensNoCarrinho.length} itens, valor total: {paraReal(valorTotal)}
         </span>

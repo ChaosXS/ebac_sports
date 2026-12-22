@@ -1,3 +1,22 @@
+# EBAC Sports — vitrine de produtos
+
+![React](https://img.shields.io/badge/React-7C3AED?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-7C3AED?style=for-the-badge&logo=typescript&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-7C3AED?style=for-the-badge&logo=redux&logoColor=white) ![Styled Components](https://img.shields.io/badge/Styled%20Components-7C3AED?style=for-the-badge&logo=styledcomponents&logoColor=white)
+
+Exercício de uma loja de produtos esportivos. A aplicação consulta produtos com RTK Query, lê o carrinho pelo estado global Redux e mantém favoritos no estado local.
+
+## Executar localmente
+
+```bash
+npm install
+npm start
+```
+
+Use `npm run build` para gerar o build e `npm test` para executar os testes configurados. A execução ainda não foi validada nesta revisão.
+
+---
+
+## Documentação original da base do exercício
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

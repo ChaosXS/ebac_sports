@@ -14,11 +14,7 @@ export const paraReal = (valor: number) =>
     valor
   )
 
-const ProdutoComponent = ({
-  produto,
-  favoritar,
-  estaNosFavoritos
-}: Props) => {
+const ProdutoComponent = ({ produto, favoritar, estaNosFavoritos }: Props) => {
   // Inicializa o dispatch para disparar ações do Redux [1, 2]
   const dispatch = useDispatch()
 

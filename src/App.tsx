@@ -21,7 +21,9 @@ function App() {
   const { data: produtos, isLoading } = useGetProdutosQuery()
 
   // 2. Substitui o useState do carrinho pelo useSelector para ler o estado global [1, 2]
-  const itensNoCarrinho = useSelector((state: RootReducer) => state.carrinho.itens)
+  const itensNoCarrinho = useSelector(
+    (state: RootReducer) => state.carrinho.itens
+  )
 
   // Mantendo favoritos como estado local (ou você pode criar um slice para ele depois)
   const [favoritos, setFavoritos] = useState<Produto[]>([])
